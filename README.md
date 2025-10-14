@@ -5,7 +5,7 @@ SpringPro: Spring Boot + Spring AI API
 •A simple Spring Boot REST API using Spring AI to generate jokes and recommend books using OpenAI’s large language models.
 •Spring has newly introduced with Artificial Intelligence with open AI, Gemeini,and others.
 where to get API keys :
-      
+      https://github.com/Arsath43/Spring-AI/blob/414202194073fdbe761656560df02390f873492e/Screenshot%20(169).png
   •In any platform like perplexity,Google Gemini,openchat.com
   
   •After got the keys from AI,Need to set up in a environment variable
